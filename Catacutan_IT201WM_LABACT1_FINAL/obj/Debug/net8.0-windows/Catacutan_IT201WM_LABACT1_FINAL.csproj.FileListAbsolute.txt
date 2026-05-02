@@ -1,0 +1,16 @@
+C:\Users\USER\Downloads\LAST\Catacutan_IT201WM_LABACT1_FINAL\bin\Debug\net8.0-windows\Catacutan_IT201WM_LABACT1_FINAL.exe
+C:\Users\USER\Downloads\LAST\Catacutan_IT201WM_LABACT1_FINAL\bin\Debug\net8.0-windows\Catacutan_IT201WM_LABACT1_FINAL.deps.json
+C:\Users\USER\Downloads\LAST\Catacutan_IT201WM_LABACT1_FINAL\bin\Debug\net8.0-windows\Catacutan_IT201WM_LABACT1_FINAL.runtimeconfig.json
+C:\Users\USER\Downloads\LAST\Catacutan_IT201WM_LABACT1_FINAL\bin\Debug\net8.0-windows\Catacutan_IT201WM_LABACT1_FINAL.dll
+C:\Users\USER\Downloads\LAST\Catacutan_IT201WM_LABACT1_FINAL\bin\Debug\net8.0-windows\Catacutan_IT201WM_LABACT1_FINAL.pdb
+C:\Users\USER\Downloads\LAST\Catacutan_IT201WM_LABACT1_FINAL\obj\Debug\net8.0-windows\Catacutan_IT201WM_LABACT1_FINAL.Form1.resources
+C:\Users\USER\Downloads\LAST\Catacutan_IT201WM_LABACT1_FINAL\obj\Debug\net8.0-windows\Catacutan_IT201WM_LABACT1_FINAL.csproj.GenerateResource.cache
+C:\Users\USER\Downloads\LAST\Catacutan_IT201WM_LABACT1_FINAL\obj\Debug\net8.0-windows\Catacutan_IT201WM_LABACT1_FINAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Downloads\LAST\Catacutan_IT201WM_LABACT1_FINAL\obj\Debug\net8.0-windows\Catacutan_IT201WM_LABACT1_FINAL.AssemblyInfoInputs.cache
+C:\Users\USER\Downloads\LAST\Catacutan_IT201WM_LABACT1_FINAL\obj\Debug\net8.0-windows\Catacutan_IT201WM_LABACT1_FINAL.AssemblyInfo.cs
+C:\Users\USER\Downloads\LAST\Catacutan_IT201WM_LABACT1_FINAL\obj\Debug\net8.0-windows\Catacutan_IT201WM_LABACT1_FINAL.csproj.CoreCompileInputs.cache
+C:\Users\USER\Downloads\LAST\Catacutan_IT201WM_LABACT1_FINAL\obj\Debug\net8.0-windows\Catacutan_IT201WM_LABACT1_FINAL.dll
+C:\Users\USER\Downloads\LAST\Catacutan_IT201WM_LABACT1_FINAL\obj\Debug\net8.0-windows\refint\Catacutan_IT201WM_LABACT1_FINAL.dll
+C:\Users\USER\Downloads\LAST\Catacutan_IT201WM_LABACT1_FINAL\obj\Debug\net8.0-windows\Catacutan_IT201WM_LABACT1_FINAL.pdb
+C:\Users\USER\Downloads\LAST\Catacutan_IT201WM_LABACT1_FINAL\obj\Debug\net8.0-windows\Catacutan_IT201WM_LABACT1_FINAL.genruntimeconfig.cache
+C:\Users\USER\Downloads\LAST\Catacutan_IT201WM_LABACT1_FINAL\obj\Debug\net8.0-windows\ref\Catacutan_IT201WM_LABACT1_FINAL.dll
